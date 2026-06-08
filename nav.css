@@ -62,9 +62,26 @@ body{
     cursor:pointer;
 }
 /* E-commerce Cards */
-.main{
+
+/* .main{
     display: inline;
     margin-left: auto;
+} */
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: auto;
+    gap: 60px;
+}
+.center-heading{
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    color: black;
+    background-color: #ff9800;
+    margin: 30px 0;
+    padding: 10px;
 }
 h1{
     text-align: center;
@@ -169,4 +186,128 @@ h1{
 
 .form button:hover{
     background:#e56700;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+    .navbar{
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .search{
+        width: 100%;
+        justify-content: center;
+    }
+
+    .search input{
+        width: 70%;
+    }
+
+    .ecom-card{
+        width: 45%;
+        margin: 10px;
+    }
+
+    .form{
+        width: 90%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .navbar{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo{
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+
+    .menu ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search{
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .search input{
+        width: 100%;
+    }
+
+    .main{
+        text-align: center;
+    }
+
+    .ecom-card{
+        width: 90%;
+        height: auto;
+        margin: 15px auto;
+        display: block;
+    }
+
+    .ecom-card img{
+        width: 100px;
+        height: 100px;
+    }
+
+    .ecom-card iframe{
+        height: 200px;
+    }
+
+    .form{
+        width: 95%;
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .logo{
+        font-size: 20px;
+    }
+
+    .menu ul li a{
+        font-size: 16px;
+    }
+
+    .search button{
+        padding: 8px;
+    }
+
+    .form h2{
+        font-size: 20px;
+    }
+
+    .form-group input{
+        font-size: 14px;
+    }
+
+    .ecom-card{
+        width: 100%;
+        margin-left: 0;
+    }
 }
